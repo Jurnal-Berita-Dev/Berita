@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="roadsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#roadsky)"/>
+  <circle cx="240" cy="180" r="65" fill="#fbbf24" fill-opacity="0.65"/>
+  <path d="M0 430 Q300 370 620 410 T1200 390 L1200 675 L0 675 Z" fill="#3f6212" fill-opacity="0.78"/>
+  <path d="M0 465 Q380 420 740 455 T1200 430 L1200 675 L0 675 Z" fill="#365314"/>
+  <polygon points="480,445 640,445 980,675 210,675" fill="#334155"/>
+  <polygon points="554,455 566,455 585,675 535,675" fill="#f8fafc" fill-opacity="0.8"/>
+  <rect x="0" y="655" width="1200" height="20" fill="#1e293b" fill-opacity="0.25"/>
+</svg>
